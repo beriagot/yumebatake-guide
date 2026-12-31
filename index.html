@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>夢見のゆめゆめ畑 遊び方ノート</title>
+<meta name="claude:search" content="ブラウザの畑ゲーム「夢見のゆめゆめ畑」の攻略Wikiのような案内ページです。作物、料理と材料、加工、家畜、素材の集め方、建物と工房、隣人の好物、鉱山、お店などを、ゲームの絵つきの表で調べられます。上の検索欄で品物の名前を入れると、関係する行だけが出ます。明るいクリーム色の画面で、左に目次、上に検索欄があります。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=M+PLUS+Rounded+1c:wght@400;700&display=swap">
+<style>:root{color-scheme:light;--bg:#fbf6ea;--card:#fffdf8;--ink:#241a10;--sub:#55483a;--line:#e4d8c2;--zeb:#f6efe0;--c:#2e6b3a;--barh:64px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:calc(var(--barh) + 12px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "M PLUS Rounded 1c",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"DotGothic16","M PLUS Rounded 1c",sans-serif;font-weight:400;line-height:1.25;margin:0}
+h1,h2{font-size:30px}h3{font-size:21px}
+table,th,td,input,.note,.lead,.tag,.hits,.toc a,summary,.kbd,p,li{font-size:inherit}
+a{color:var(--c)}
+.hero{background:#2a2163 url(img/title.png) center 40%/cover no-repeat;image-rendering:pixelated;height:clamp(150px,30vh,300px)}
+.head{padding:18px max(16px,calc(50% - 620px)) 6px}
+.head p{margin:6px 0 0;max-width:760px;color:var(--sub)}
+.bar{position:sticky;top:0;z-index:6;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(16px,calc(50% - 620px))}
+.bar input{width:100%;font:inherit;padding:10px 16px;border-radius:12px;border:2px solid var(--line);background:#fff;color:var(--ink)}
+.bar input:focus{outline:3px solid var(--c);outline-offset:1px}
+.hits{color:var(--sub);padding-top:4px}.hits:empty{display:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px 80px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:start}
+aside{position:sticky;top:calc(var(--barh) + 12px);max-height:calc(100vh - var(--barh) - 24px);overflow:auto;padding-top:24px}
+aside details{background:none;border:0;padding:0;margin:0}
+aside summary{display:none}
+.toc{display:flex;flex-direction:column;gap:2px}
+.toc a{padding:6px 12px;border-radius:10px;color:var(--ink);text-decoration:none;min-height:40px;display:flex;align-items:center}
+.toc a:hover,.toc a:focus-visible{background:#fff;color:var(--c);outline:none}
+section{padding-top:34px}
+section>h2{padding-bottom:8px;margin-bottom:10px;border-bottom:2px solid var(--line)}
+.lead{color:var(--sub);margin:0 0 14px;max-width:780px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.grid .card{margin:0}
+h3{margin-bottom:8px;display:flex;gap:10px;align-items:center}
+.pre{white-space:pre-line}
+ol.flow{padding-left:1.4em;margin:6px 0}ol.flow li{margin:6px 0}
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--card)}
+th,td{padding:9px 11px;border-bottom:1px solid var(--line);text-align:start;vertical-align:middle}
+tbody tr:nth-child(even) td{background:var(--zeb)}
+th{font-weight:700;color:var(--ink);background:#efe5d1;position:sticky;top:var(--barh);z-index:2;white-space:nowrap}
+td.num{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+.scroll{overflow:auto;max-height:78vh;border-radius:12px;border:1px solid var(--line)}
+.scroll th{top:0}
+.p{position:relative;display:inline-block;vertical-align:middle;flex:none;overflow:hidden}
+.p i{position:absolute;background-repeat:no-repeat;image-rendering:pixelated}
+.nm{display:flex;align-items:center;gap:8px;font-weight:700}
+.ing{display:inline-flex;align-items:center;gap:3px;margin:2px 8px 2px 0;white-space:nowrap}
+.tag{display:inline-block;padding:0 8px;border-radius:999px;border:1px solid var(--c);color:var(--c);margin-right:4px;white-space:nowrap}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;margin:12px 0}
+summary{cursor:pointer;font-weight:700;min-height:32px}
+.face{width:80px;height:80px;border-radius:12px;background-size:320px 80px;background-position:0 0;image-rendering:pixelated;background-color:var(--zeb)}
+.who{display:flex;gap:14px;align-items:flex-start}
+.hide{display:none!important}
+.note{color:var(--sub)}
+mark{background:#ffe08a;color:inherit;border-radius:3px}
+.kbd{font-family:"DotGothic16",monospace;border:1px solid var(--line);border-bottom-width:3px;border-radius:6px;padding:0 7px;background:#fff}
+@media(max-width:900px){.wrap{display:block}aside{position:static;max-height:none;padding-top:12px}aside details{border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--card)}aside summary{display:list-item}.toc{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));padding-top:6px}}
+@media(max-width:600px){body{font-size:16px}h1,h2{font-size:26px}h3{font-size:19px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start;background:none!important}.stack tr:nth-child(even){background:var(--zeb)}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;color:var(--sub)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="hero" role="img" aria-label="夢見のゆめゆめ畑の タイトル画面"></header>
+<div class="head"><h1>夢見のゆめゆめ畑 遊び方ノート</h1><p>作物・料理・加工・家畜・建物・隣人まで、ゲームの中の数字をそのまま表にしました。上の検索欄に品物の名前を入れると、関係する行だけが出ます。</p></div>
+<div class="bar" id="bar"><input id="q" type="search" placeholder="さがす（例：卵、白菜、木材、眠夢）" aria-label="さがす" autocomplete="off"><div class="hits" id="hits"></div></div>
+<div class="wrap"><aside><details id="tocbox" open><summary>目次</summary><nav class="toc" id="toc"></nav></details></aside>
+<main id="main"><p class="note" id="load">読みこみ中…</p></main></div>
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D;
+const SEA=['春','夏','秋','冬'];
+const nm=k=>D.names[k]||k;
+function pic(k,z=32,ops){z=Math.round(z*1.3);ops=ops||D.pics[k]||(D.sz[k]?[[k,0,0,D.sz[k][0],D.sz[k][1],0,0,64,64]]:null);if(!ops)return `<span class="p" style="width:${z}px;height:${z}px"></span>`;const f=z/64;return `<span class="p" style="width:${z}px;height:${z}px">`+ops.map(([n,sx,sy,sw,sh,dx,dy,dw,dh])=>{const [W,H]=D.sz[n]||[64,64],kx=dw/sw*f,ky=dh/sh*f;return `<i style="left:${dx*f}px;top:${dy*f}px;width:${dw*f}px;height:${dh*f}px;background-image:url(img/${n}.png);background-size:${W*kx}px ${H*ky}px;background-position:${-sx*kx}px ${-sy*ky}px"></i>`}).join('')+'</span>'}
+const item=(k,z=28)=>`<span class="nm">${pic(k,z)}${esc(nm(k))}</span>`;
+const ing=(o,z=22)=>Object.entries(o||{}).map(([k,n])=>`<span class="ing">${pic(k,z)}${esc(nm(k))}×${n}</span>`).join('');
+const yen=n=>n?Number(n).toLocaleString('ja-JP')+'円':'';
+const seaTags=s=>SEA.map((x,i)=>s&&s.includes(x)?`<span class="tag s${i}">${x}</span>`:'').join('');
+const tbl=(heads,rows,cls='stack')=>`<div class="${cls==='scroll'?'scroll':''}"><table class="${cls}"><thead><tr>${heads.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows.join('')}</tbody></table></div>`;
+const tr=(cells,s)=>`<tr class="r" data-s="${esc(s)}">${cells.map(c=>Array.isArray(c)?`<td class="num">${c[0]}</td>`:`<td>${c}</td>`).join('')}</tr>`;
+const hm=m=>m>=1440?Math.round(m/144)/10+'日':m>=60?Math.round(m/6)/10+'時間':m+'分';
+
+const S=[];const sec=(id,t,lead,body)=>S.push({id,t,html:`<section id="${id}"><h2>${t}</h2>${lead?`<p class="lead">${lead}</p>`:''}${body}</section>`});
+
+function build(){
+const A=Object.fromEntries(D.asobi.map(a=>[a[1],a[2]]));
+// はじめの流れ
+sec('start','はじめの流れ','画面の上に出る「いちばんの目標」の順番です。急がなくても大丈夫で、手帳（J）の「やること」でも見られます。',
+`<div class="grid"><div class="card r" data-s="はじめ 最初 片付け 耕す 種 水 寝る 出荷"><h3>${pic('tool_hoe',28)}1日目〜</h3><ol class="flow"><li>家の前の草や石、木を8つ片付ける</li>${D.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>
+<div class="card r" data-s="ダンジョン 門 本"><h3>${pic('item_book',28)}畑に慣れたら</h3><ol class="flow"><li>下の棚の本を持って、ダンジョンへの門を開く</li><li>開いた門から、夢のダンジョンへ行く</li></ol><p class="note">4日目からは夜の街の広場の屋台、6日目からは広場の古い祠も見られます。</p></div>
+<div class="card r" data-s="チェスト 炉 家 納屋 風車 図書館 展望台 温室 鉱山 棚 直す"><h3>${pic('wood',28)}古い建物を直していく</h3><ol class="flow"><li>家の作業台でチェストを作る（木材15）</li><li>作業台で小さな炉を作る（石20、銅鉱石3）</li><li>山の火雲に家を直してもらう（木材20、石10、500円）</li><li>壊れた納屋を直す（木材20、石5）</li><li>丘の風車を直す（木材15、石10）</li><li>街の図書館を直す（木材20、銅の延べ板3）</li><li>丘の展望台を直す（木材15、鉄の延べ板4）</li><li>火雲に温室を建ててもらう</li><li>鉱山の底（15階）を目指す</li><li>図書館の「集めた物の棚」をうめる</li></ol></div>
+<div class="card r" data-s="季節 20日 鍋 材料"><h3>${pic('food_pot',28)}季節と鍋</h3><p>1つの季節は20日です。20日の夜はみんなで鍋なので、家の「鍋の材料」に、とれた物を20こ入れておきます。</p><p class="note">夜の2時までに家のベッドで寝ます。過ぎるとその場で眠ってしまいます。</p></div></div>`);
+// 操作
+const keys=[['矢印 / W・A・S・D','歩く、選ぶ'],['Enter / スペース / X','使う・話す・調べる・決める'],['Esc','閉じる・戻る'],...D.keys.map(s=>s.split('：')),['R','道具の範囲を切りかえる（範囲のある道具を持っていない時は、置き物の届く範囲を見る）']];
+sec('keys','操作','キーボードのボタンです。手帳（J）の「遊び方」→「ボタンと キー」でも見られます。',
+`<div class="card">${tbl(['キー','すること'],keys.map(([a,b])=>tr([`<span class="kbd">${esc(a)}</span>`,esc(b)],a+' '+b)))}<p class="note">ゲームパッドでも遊べます。ボタンの名前は、ゲームの中の「ボタンと キー」に出ます。範囲の切りかえは、右スティックの押しこみです。</p></div>`+
+`<div class="grid"><div class="card r" data-s="範囲 1マス 縦3 前3 3×3 5×5 くわ じょうろ 鎌 つるはし R 切りかえ"><h3>${pic('tool_hoe',28)}道具の範囲を切りかえる</h3><p>くわ・じょうろ・鎌・つるはしを持っているとき、Rキー（右スティック押しこみ）か、画面の左上の「範囲」のボタンで、使う範囲を切りかえます。強化で届く形だけが出ます。</p>`+tbl(['道具','強化1回','強化2回'],[['くわ・じょうろ','1マス・縦3・前3','＋3×3'],['つるはし','1マス・縦3・前3','＋3×3'],['鎌','1マス・縦3・前3・3×3','＋5×5（星の鎌）']].map(([a,b,c])=>tr([esc(a),esc(b),esc(c)],a+' '+b+' '+c)))+`<p class="note">縦3は向いている方へまっすぐ3マス、前3は目の前の横に3マスです。強化していない道具は1マスだけです。</p></div>
+<div class="card r" data-s="鎌 刈る 作物 収穫 まとめて"><h3>${pic('weapon_scythe',28)}鎌で作物を刈る</h3><p>鎌の範囲に実った作物があると「まとめて 刈る」になり、範囲の中の実った作物を全部とります。まだ実っていない作物はそのまま残ります。雑草や草もいっしょに刈れます。</p></div>
+<div class="card r" data-s="つるはし 種 取り出す 地面に戻す 土 まとめて"><h3>${pic('weapon_pick',28)}耕した土をまとめて地面に戻す</h3><p>強化したつるはしで範囲を広げ、耕した土の前でEnterを押すと「まとめて 地面に 戻す」になります。植えた種は持ち物に戻ってから、土が元の地面に戻ります。</p><p class="note">種が植わっているときだけ、何の種がいくつ戻るかを1回だけ聞きます。実った作物のマスは残ります。</p></div>
+<div class="card r" data-s="チェスト 動かす 中身 届け先"><h3>${pic('o_chest',28)}チェストを中身ごと動かす</h3><p>チェストの「動かす」で、中の物と色ごと手に持てます。置いた所で元のとおりに戻り、お手伝いの届け先もそのまま新しい場所のチェストになります。</p><p class="note">途中でEscを押して持ち物にしまったときは、中身は次に置いたチェストに入ります。</p></div>
+<div class="card r" data-s="朝 お知らせ 手帳 今日の予定"><h3>${pic('item_envelope',28)}朝のお知らせ</h3><p>手帳（J）の「今日の予定」に、その朝のお知らせが並びます。題名は中身の頭なので、「川えび11、沢がに6…」のように、何のお知らせか分かります。</p></div></div>`);
+// 遊び方
+sec('howto','遊び方（手帳より）','ゲームの手帳に入っている説明です。',`<div class="grid">${D.asobi.map(([p,t,x])=>`<div class="card r" data-s="${esc(t+' '+x)}"><h3>${pic(p.replace(/^=/,''),28)}${esc(t)}</h3><p class="pre">${esc(x)}</p></div>`).join('')}</div>`);
+// 作物
+const crops=D.crops.filter(c=>!c.rare||c.seed);
+sec('crops','作物','種の値段・育つ日数・売値は、ゲームの中の数字です。「とれ方」には、1回とったら終わりか、とったあと何日でまた実るかを書いています。',
+tbl(['作物','季節','日数','とれ方','種','売値'],D.crops.map(c=>{const sk=c.seedk;return tr([item(c.k),seaTags(c.sea)||(c.from?'神話の作物':''),[c.days+'日'],(c.again?`${c.again}日ごとに何回も`:'1回')+(c.h&&!c.again?`（${c.h[0]}〜${c.h[1]}こ）`:'')+(c.how?`<div class="note">${esc(c.how)}</div>`:''),[c.seed?yen(c.seed):'—'],[yen(c.sell)]],c.n+' '+(c.sea||'')+' '+(sk?nm(sk):'')+' 作物 畑')}),'scroll'));
+// 料理
+const recRow=(r,w)=>{const [k,o,n]=r,i=D.items[k]||{};return tr([item(k),ing(o),esc(w),[yen(i.s)],[i.e?i.e:'']],nm(k)+' '+Object.keys(o).map(nm).join(' ')+' 料理 '+w)};
+sec('cook','料理と材料','台所は家のかまどで作る料理、石窯は石窯で焼く料理です。チェストにしまった物は、そのまま材料に使えます。「元気」は食べたときに戻る量です。',
+tbl(['料理','材料','作る所','売値','元気'],[...D.recipes.map(r=>recRow(r,'台所')),...D.bakes.map(r=>recRow(r,'石窯'))],'scroll'));
+// 加工
+sec('kakou','加工','作業台で作る加工の道具です。1回に5回分まで入れられ、寝ている間も進みます。',`<div class="grid">${D.mach.map(m=>{const n=m.conv.length;const L=m.conv.slice(0,60).map(([a,b,mm,t,u])=>`<span class="ing">${pic(a,20)}${esc(nm(a))}${u>1?'×'+u:''} → ${pic(b,20)}${esc(nm(b))}${mm>1?'×'+mm:''}</span>`).join(' ');return `<div class="card r" data-s="${esc(m.n+' '+m.d+' '+m.conv.map(c=>nm(c[0])+' '+nm(c[1])).join(' '))}"><h3>${pic('o_'+m.k,30)}${esc(m.n)}</h3><p>${esc(m.d)}</p><p class="note">材料：${ing(m.cost,18)}／かかる時間：${hm(m.conv[0][3])}</p><details><summary>作れる物（${n}）</summary><p>${L}${n>60?' ほか':''}</p></details></div>`}).join('')}</div>`);
+// 家畜
+const pets=D.pets;
+sec('pets','家畜','黒姫に頼むと家畜を迎えられます（納屋を直してから）。牧草をやると、次の朝に品がとれます。',
+tbl(['家畜','値段','とれる物','とれる間隔','大人まで','その他'],pets.map(p=>tr([`<span class="nm">${pic('',30,D.petPics[p.k])}${esc(p.n)}</span>`,[p.cost?yen(p.cost):'配合'],p.get?item(p.get,22)+`<div class="note">1回に${(D.tore[p.k]||1)}つ</div>`:'',[p.days>1?p.days+'日ごと':'毎日'],[p.grow?p.grow+'日':''],(p.meat?`お肉：${esc(nm(p.meat[0]))}×${p.meat[1]}（大人2ひきで子が生まれる）`:'')+(p.mix?`配合：${p.mix.map(k=>esc((pets.find(q=>q.k===k)||{}).n||k)).join('×')}`:'')+(p.pw?`<div class="note">${esc(p.pw)}</div>`:'')],p.n+' '+(p.get?nm(p.get):'')+' 家畜 '+(p.meat?nm(p.meat[0]):''))),'scroll')+
+`<div class="card r" data-s="家畜 納屋 鳥小屋 なでる 卵 ミルク 子 ブオポス マガー鳥"><ul><li>納屋は6ひき。広げると12ひき、もっと広げると16ひきです。</li><li>鳥小屋（シャンタク鳥・マガー鳥など）は10ひき。「鳥小屋を 広くする」で20ひきです。</li><li>ショゴス小屋は6ひきです。</li><li>シャンタク鳥と仔山羊を毎日なでると、次の朝の卵・ミルクが1つ多くなります（品をとってから、牧草をやって、もう一度話しかける）。</li><li>ブオポスは2日ごと、マガー鳥は毎日、大人2ひきにつき1ぴき子が生まれます。</li><li>家畜には特徴があり、配合で子に受けつがれます。とれる数が増える特徴もあります。</li></ul></div>`);
+// 素材
+const MAT=[['wood','夢の木材','斧で木を切る：森45本・山4本・丘6本。1本2〜3こで、3日で生え直します。','植えた木：1回4〜5こ。切り株は2日でまた木になります（掘りおこすと元の地面に戻ります）。','工房の「木こり」：1日20こ（強化すると60・120）。','雑貨店で30円、20こまとめて600円。'],['stone','黒い石','つるはしで岩をくだく：山20か所・森3か所・浜3か所。3日で戻ります。','鉱山の岩（浅い階ほど石が多い）。','工房の「採掘」：1回に石6つ。','雑貨店で60円。'],['ore_cu','銅鉱石','鉱山の1階から。山の岩からもたまに出ます。','雑貨店で140円。'],['ore_fe','鉄鉱石','鉱山の5階から。銅のつるはしが要ります。'],['ore_st','星の鉱石','鉱山の10階から。鉄のつるはしが要ります。'],['bar_cu','延べ板','小さな炉で、鉱石3つから1枚。4時間かかり、5回分まで入れられます。'],['gem','夢の宝石','鉱山の岩からたまに出ます。深い階ほど出やすくなります（1階で約2%、15階で約8%）。','工房の「採掘」でもたまに。'],['jueki','木の樹液','樹液の桶を、葉が落ちている木に付けると、毎朝2〜3つたまります。'],['berry','木の実・山きのこ','工房の「木の実ひろい」：1回に3つずつ。','きのこの原木：3日ごとに2つ（雨の日は3つ）。'],['esa','牧草','納屋で1つ20円で買えます。','工房の「牧草刈り」：1回に6つ。'],['iwashi','魚','釣り（1回に元気4）。','工房の「釣り」：1回に3びき。'],['hamaguri','浜・川の物','しかけかご：えさなしで1晩に1〜2こ。えさだんごを入れると3〜5こで、ねらった物が8割。']];
+sec('mats','素材の集め方','建物や道具に使う素材の、手に入れ方です。',`<div class="grid">${MAT.map(([k,t,...l])=>`<div class="card r" data-s="${esc(t+' '+l.join(' '))}"><h3>${pic(k,30)}${esc(t)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>`);
+// 建物
+const B=Object.entries(D.bcost).filter(([k])=>!/^kobo\d/.test(k));const on=k=>D.objs.find(o=>o.k===k)||{n:k,d:''};
+sec('build','建物・工房・自動化','建物は、山の火雲に頼んで建ててもらいます。家のまわりか、南の空き地に建ちます。',
+`<h3 style="margin:10px 0">建物</h3>`+tbl(['建物','できること','材料','お金','日数'],B.map(([k,[c,y,dd]])=>{const o=on(k);return tr([item('o_'+k),esc(o.d),ing(c),[yen(y)],[dd+'日']],o.n+' '+o.d+' 建物 '+Object.keys(c).map(nm).join(' '))}),'scroll')+
+`<p class="note">ちびショゴスの工房は8軒まで建てられ、1軒ずつちがう仕事を頼めます。</p><h3 style="margin:18px 0 10px">直す・広げる</h3>`+tbl(['工事','内容','材料','お金'],[...(D.fix||[]).map(q=>tr([esc(q.n),esc(q.d),ing(q.cost),[yen(q.yen)]],q.n+' '+q.d)),...D.hwork.map(q=>tr([esc(q.n),esc(q.d),ing(q.cost),[yen(q.yen)]],q.n+' '+q.d))])+
+`<h3 style="margin:18px 0 10px">工房の仕事</h3>`+tbl(['仕事','内容'],D.fjob.map(q=>tr([esc(q.n),esc(q.d)],q.n+' '+q.d+' 工房')))+`<p class="note">工房は、仕事を頼める数が3つ（強化1回で4つ、2回で6つ）です。とってくる数は、強化すると3倍、6倍になります。強化1回目：${ing(D.fup.kobo[0][0],18)}${yen(D.fup.kobo[0][1])}。2回目：${ing(D.fup.kobo[1][0],18)}${yen(D.fup.kobo[1][1])}。</p><p class="note">食屍鬼の食堂は、昼と夕方に料理を出します。出せる料理は2品（強化で3品・5品）、1日の皿数は10皿（強化で30皿・60皿）です。</p>`+
+`<h3 style="margin:18px 0 10px">畑と持ち物の強化（作業台）</h3>`+tbl(['名前','内容','材料','お金'],D.crafts.filter(q=>!/お守り|鍵/.test(q.n)).map(q=>tr([esc(q.n),esc(q.d||''),ing(q.cost),[yen(q.yen)]],q.n+' '+(q.d||''))))+
+`<h3 style="margin:18px 0 10px">火雲の道具</h3>`+tbl(['道具','値段','内容'],(D.tools||[]).map(([t,r,d])=>tr([esc(t),[esc(r)],esc(String(d).replace(/\x01([^\x01]*)\x01/g,(m,s)=>'材料：'+s.split(',').map(x=>{const[a,b]=x.split(':');return nm(a)+b}).join('、')+' '))],t+' '+d)))+
+`<p class="note">道具の強化は、今の道具を1段ずつ上げます。表は今の段の次の道具です。</p>`);
+// 道具と家具
+const TY={m:'加工の道具',f:'畑に置く物',a:'設備',c:'水ぎわ・木に付ける物',d:'庭の飾り',w:'柵と道',h:'家具',t:'苗木'};
+sec('objs','作業台で作る物','作業台で作れる物です。種類ごとに分けています。',Object.entries(TY).map(([t,lab])=>{const L=D.objs.filter(o=>o.ty===t&&o.cost);if(!L.length)return'';return `<details ${t==='m'?'open':''}><summary>${lab}（${L.length}）</summary>`+tbl(['名前','内容','材料'],L.map(o=>tr([item('o_'+o.k,26),esc(o.d),ing(o.cost)],o.n+' '+o.d+' '+lab+' '+Object.keys(o.cost).map(nm).join(' '))))+'</details>'}).join(''));
+// 隣人
+const W=Object.keys(D.who);
+sec('people','隣人','話しかけたり、好きな物を贈ったりすると仲よくなります。好物は、ゲームのデータにある「大好物」と「好物」です。',
+`<div class="card r" data-s="仲よく 話す 贈る プレゼント ハート"><ul><li>その日はじめて話しかけると、仲よし度が少し上がります。</li><li>贈り物は、大好物がいちばん、好物が次に上がります。ほかの物でも少し上がります。</li><li>♥が増えるほど、上がり方はゆっくりになります。♥は5つまでです。</li></ul></div>`+
+`<div class="grid">${W.map(k=>{const L=D.lines[k];return `<div class="card r" data-s="${esc(D.who[k]+' '+L.love.map(nm).join(' ')+' '+L.like.map(nm).join(' '))}"><div class="who"><div class="face" style="background-image:url(img/kao_${k}.png)"></div><div><h3>${esc(D.who[k])}</h3><p class="note">大好物</p><p>${L.love.map(q=>`<span class="ing">${pic(q,22)}${esc(nm(q))}</span>`).join('')}</p></div></div><details><summary>好物（${L.like.length}）</summary><p>${L.like.map(q=>`<span class="ing">${pic(q,20)}${esc(nm(q))}</span>`).join('')}</p></details></div>`}).join('')}</div>`+
+`<details class="r" data-s="恋愛 恋人 告白 お守り 同居 鍵 部屋"><summary>恋人と同居の進め方（ネタバレを含みます）</summary><ol class="flow"><li>♥1・♥3・♥5になると、それぞれ話を1つずつ聞けます（頭の上に印が出ます）。話と話のあいだは5日あきます。</li><li>3つめの話から7日たつと、星のお守りを渡せます。お守りは作業台の「畑と持ち物の強化」で作ります（${ing({gem:2,bar_cu:2},18)}1,000円）。渡すと恋人になります。</li><li>恋人になって14日たつと、新しい部屋の鍵を渡せます。作業台の「部屋を足して、鍵を作る」で作ります（${ing({wood:40,stone:30,bar_fe:3},18)}5,000円）。渡すと、いっしょに暮らせます。</li><li>いっしょに暮らすと、家で話しかけたときに暮らしの話が続きます。</li></ol><p class="note">外で起きる話は、雨の日や夕方6時より後、家の中では始まりません。すねてしまったときは、好物を渡すか、3日たつと仲直りできます。</p></details>`);
+// できごと
+sec('events','季節のできごと','その日だけのできごとです。見のがしても、次の年にまた見られます。中身は書いていません。',
+tbl(['季節','日','時間','場所','できごと','いっしょ','要る物'],D.evs.map(e=>tr([`<span class="tag s${e.s}">${SEA[e.s]}</span>`,[e.d+'日'],[e.tm?`${Math.floor(e.tm[0]/60)%24}時〜${Math.floor(e.tm[1]/60)%24}時`:''],esc(e.a),esc(e.t),esc(e.w||''),ing(e.need||{},18)],SEA[e.s]+' '+e.t+' '+e.a+' '+(e.w||'')+' できごと'))),'scroll');
+// 釣り
+sec('fish','釣りとしかけかご','魚は、場所・季節・時間で釣れる物が変わります。説明はゲームの図鑑の文です。',
+tbl(['魚','売値','釣れる所'],D.fish.map(f=>tr([item(f.k),[yen(f.s)],esc(f.how)],f.n+' '+f.how+' 魚 釣り')),'scroll')+
+`<div class="card r" data-s="しかけかご 浜 川 かに 貝"><h3>${pic('o_trap',28)}しかけかご</h3><p>水ぎわを向いて置き、寝ると次の朝に入っています。</p><p>海：${D.catch.sea.map(k=>`<span class="ing">${pic(k,20)}${esc(nm(k))}</span>`).join('')}</p><p>川・池：${D.catch.fresh.map(k=>`<span class="ing">${pic(k,20)}${esc(nm(k))}</span>`).join('')}</p>${tbl(['かご','えさなし','えさだんごあり'],[['しかけかご','1晩に1〜2こ（1割は変な物）','1晩に6〜8こ（8割がねらった物）'],['大きなかご','1晩に2〜4こ','1晩に12〜16こ']].map(([a,b,c])=>tr([esc(a),esc(b),esc(c)],a+' '+b+' '+c)))}<p class="note">えさだんごは作業台の「持ち歩く物」で、樹液1つと、木の実・たにし・小麦粉のどれか1つから8こ作れます。かご1つに1晩1こ使います。</p><p class="note">大きなかごは、作業台の「持ち歩く物」で「大きなかごの わく」（${ing({bar_fe:1,wood:6},18)}）を作り、かごを見て「大きなかごに する」を選びます。かごを動かすと、わくは手元に戻ります。</p><p class="note">深きものの子のお手伝い（作業台の「畑と持ち物の強化」）を作ると、毎朝すべてのかごの中身を畑のチェストに届け、チェストにえさだんごがあれば入れ直してくれます。朝のお知らせに、届いた数の合計と、えさを入れたかごの数が出ます。</p></div>`);
+// 鉱山
+sec('mine','鉱山','山の上に入口があります。岩を掘ると、鉱石と下へのはしごが出ます（9こ掘るまでには必ず見つかります）。',
+`<div class="grid">${D.mine.map(([t,,d])=>`<div class="card r" data-s="${esc(t+' '+d)} 鉱山"><h3>${esc(t)}</h3><p class="pre">${esc(String(d).replace(/\n今までの記録.*$/,''))}</p></div>`).join('')}</div><div class="card r" data-s="岩 かたさ つるはし 宝石">${tbl(['岩','たたく回数（古いつるはし）','要るつるはし'],[['stone','岩',2,'古い'],['ore_cu','銅の岩',3,'古い'],['ore_fe','鉄の岩',5,'銅'],['ore_st','星の岩',7,'鉄']].map(([k,n,h,p])=>tr([item(k,24).replace(esc(nm(k)),esc(n)),[h+'回'],p+'のつるはし'],n)))}<p class="note">つるはしを1段強くするごとに、たたく回数が1回減ります（最低1回）。15階がいちばん底です。火雲の鍛え場で「大きい つるはし」「特大の つるはし」にすると、範囲の岩をいちどにたたけます。1マスごとに元気を1つ使うので、1日に掘れる量は変わらず、早く掘れます。</p></div>`);
+// ダンジョン
+sec('dungeon','夢のダンジョン','',`<div class="card r" data-s="ダンジョン 門 本 祠 洞穴"><p class="pre">${esc(A['夢のダンジョン']||'')}</p><p class="note">街の広場の古い祠にお供えをすると、洞穴の奥へ行けるようになります。遊び方は夢のダンジョンと同じです。</p><p class="note">深淵で主に勝ったときは、深淵の勝ち台詞になります（天城主と沖田は、物語の台詞のままです）。</p></div>`);
+// お店
+const shop=(t,key)=>`<details class="r" data-s="${esc(t)}"><summary>${esc(t)}</summary>${SEA.map((s,i)=>{const L=D.shops[key+i]||[];return `<p><span class="tag s${i}">${s}</span> ${L.map(([k,n,r])=>`<span class="ing">${k?pic(k,20):''}${esc(n)} ${esc(r)}</span>`).join('')}</p>`}).join('')}</details>`;
+sec('shops','お店','季節によって並ぶ物が変わります。',shop('千貌の店（雑貨）','store')+shop('花屋','flor')+`<details class="r" data-s="黒姫 家畜"><summary>黒姫（家畜）</summary>${tbl(['家畜','値段','内容'],(D.petShop||[]).map(([t,r,d])=>tr([esc(t),[esc(r)],esc(d)],t+' '+d)))}</details>`);
+// さくいん
+const U=D.uses||{};const where=k=>{const w=[];if(D.crops.some(c=>c.k===k))w.push('畑');if(D.crops.some(c=>c.seedk===k)||Object.values(D.shops).some(L=>(L||[]).some(q=>q[0]===k)))w.push('お店');if(D.recipes.some(r=>r[0]===k))w.push('台所');if(D.bakes.some(r=>r[0]===k))w.push('石窯');if(D.goods.some(r=>r[0]===k))w.push('作業台');const m=D.mach.find(m=>m.conv.some(c=>c[1]===k));if(m)w.push(m.n);if(D.pets.some(p=>p.get===k||(p.meat&&p.meat[0]===k)))w.push('家畜');if(D.fish.some(f=>f.k===k))w.push('釣り');if(Object.values(D.catch).some(l=>l.includes(k)))w.push('しかけかご');if(/^ore_|^gem$/.test(k))w.push('鉱山');return w};
+const IX=Object.keys(U).filter(k=>D.names[k]).sort((a,b)=>nm(a).localeCompare(nm(b),'ja'));
+sec('index','品物さくいん','使い道のある品物の一覧です。使い道は、ゲームの中の「使い道」と同じ表から作っています。',tbl(['品物','手に入る所','売値','使い道'],IX.map(k=>{const u=U[k];return tr([item(k,26),esc(where(k).join('、')),[yen((D.items[k]||{}).s)],Object.entries(u).map(([g,l])=>`<span class="tag">${esc(g)}</span>${esc(l.slice(0,8).join('、'))}${l.length>8?' ほか'+(l.length-8):''}`).join('<br>')],nm(k)+' '+where(k).join(' ')+' '+Object.values(u).flat().join(' '))}),'scroll'));
+$('main').innerHTML=S.map(s=>s.html).join('');$('toc').innerHTML=S.map(s=>`<a href="#${s.id}">${s.t}</a>`).join('');
+const bh=()=>document.documentElement.style.setProperty('--barh',$('bar').offsetHeight+'px');bh();addEventListener('resize',bh);if(innerWidth<=900)$('tocbox').open=false;$('toc').addEventListener('click',()=>{if(innerWidth<=900)$('tocbox').open=false});
+}
+const rows=()=>[...document.querySelectorAll('.r')];
+function find(){const q=$('q').value.trim();const R=rows();if(!q){R.forEach(r=>r.classList.remove('hide'));document.querySelectorAll('section').forEach(s=>s.classList.remove('hide'));$('hits').textContent='';return}
+const ws=q.split(/\s+/);let n=0;R.forEach(r=>{const s=(r.dataset.s||'')+' '+r.textContent;const ok=ws.every(w=>s.includes(w));r.classList.toggle('hide',!ok);if(ok){n++;const d=r.closest('details');if(d)d.open=true;r.querySelectorAll('details').forEach(x=>x.open=true)}});
+document.querySelectorAll('section').forEach(s=>s.classList.toggle('hide',!s.querySelector('.r:not(.hide)')));$('hits').textContent=n?`「${q}」が ${n} か所にあります`:`「${q}」は 見つかりませんでした`}
+let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(find,180)});
+fetch('data.json').then(r=>r.json()).then(j=>{D=j;build();if(location.hash){const e=document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()}}).catch(e=>{$('load').textContent='読みこめませんでした：'+e.message});
+}
+</script>
+</body>
+</html>
